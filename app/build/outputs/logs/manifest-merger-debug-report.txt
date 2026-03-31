@@ -1,0 +1,605 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:17:1-91:12
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:17:1-91:12
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:17:1-91:12
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:17:1-91:12
+MERGED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:2:1-15:12
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/b1b19224a952ac394e6fdb0b83e87f3c/transformed/preference-ktx-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:2:1-15:12
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:2:1-15:12
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:2:1-15:12
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:2:1-15:12
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c5f8c05fe2d936d627c588af65064965/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/2b50fcd1078e7f09d3df90ab63a4d0d9/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/clementang/.gradle/caches/9.0.0/transforms/144ed7c1a4b92709824a003197160127/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/clementang/.gradle/caches/9.0.0/transforms/ad573086cb95b7aacb628632fb478c0c/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/0aca34c66740dd948057c008ebca083b/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/clementang/.gradle/caches/9.0.0/transforms/bc745bd1b71774c5eaa1059ac1097f8b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/2d14571d30c53727e7f13fc607d8e59c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/dced3edfac380cc4a7d2dcb37141e2f9/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:glide:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/5da1f933085bdc25620fffc3fb307e2f/transformed/glide-5.0.5/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a0371b5e29a585c02d589bd53a671b78/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/1e437e3c8b913a3d0a1dd0da8a4aebe0/transformed/fragment-ktx-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/593bd52c245bd2243f0beadc2686f2c9/transformed/fragment-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/clementang/.gradle/caches/9.0.0/transforms/f63cc71a452eeae1b569d95feb4eaac7/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2c0e72ce1515a747f382791f90f95a3a/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/905e92a541c310c1eefa0bbaccc98c42/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/4681d582b8b76333f73f2eb8aeca50d4/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a7b3fa6a7a4bd64d25b9d2fd50469d03/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/3a352b24289bc44d6e6bd7dcf843ab1b/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/5cf1e80858c0029746cc4e50bc2686a1/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/321c6e2c20bfcc4142b1f83b0f424ea3/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/6b491d2cad846985547fe6d556f165ae/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/078bc962de02e3bfb404b5d237545027/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c252e10195c01b24cf1b3cdc18523bcd/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/03511eed5e28f9bf663940f519eee160/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/160eb6869f34c9f0771196b3743b1109/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/70a1c9bb187850b2ac6261aa6ca7ad98/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/e349afa489804296ce10b0915aebe987/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/ce0f6642ea2c6f18070a85dcb7aacdc9/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/785bb1bf9d1e1b84d6de5bedcd7f21a8/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/84473f7b787845800cde1c4fb0641b5c/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/fd65932b64104d9b733e7614437e2930/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/f7e662a826436df85624e19f957e5374/transformed/lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/6bafd5e56d13d385a7a1e21f304ac4cd/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/170b62f0b3fc1cc2e77ee433589c450f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/6d892aaf74c59768f612bfdf5c9693b0/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/45b07b3ecf3e8b669be2fb329e46b887/transformed/core-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/967fdf964c55c116c181d061ae27c1d2/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/de8e106b68e91ceb9488a5e383937730/transformed/transport-api-2.2.1/AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/86ec1e4e4bcd45f445c20b32814b9b42/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/9a52f37af24384b7fcc94e35bbf68300/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/b223bd8948f49825b95c72402ec38ee7/transformed/gifdecoder-5.0.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/clementang/.gradle/caches/9.0.0/transforms/c507e2c3a2eca27c73c0d256a6c7cd29/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d2c7765e4fc94b3373fb080f8ce29c40/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/75ebb0d469b18c72f15732b69fb86f52/transformed/firebase-components-16.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/9163e5ea1f9e7d4e41a04936000042c0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/90603a00842f5978057745267dfa33a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/21edc8e43b049dedca0f79e2903d2636/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c2faf35d5b22016d9d179e531bae21e0/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/e24b3692c8a9465a5cb415522ce65646/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/10beccad4a346c2f749c3620b0f36d39/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a41a0bbf285591592b569233dc4f4e0b/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/clementang/.gradle/caches/9.0.0/transforms/ff32739313e76bfededa17f6713f4cad/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/6944c48edc85b2145489de9e355b99a7/transformed/disklrucache-5.0.5/AndroidManifest.xml:2:1-7:12
+	package
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:18:5-42
+		INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:17:11-69
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:20:3-78
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:20:20-75
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:21:3-79
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:21:20-76
+application
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:23:3-89:17
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:23:3-89:17
+MERGED from [com.google.android.material:material:1.12.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c5f8c05fe2d936d627c588af65064965/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c5f8c05fe2d936d627c588af65064965/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/clementang/.gradle/caches/9.0.0/transforms/bc745bd1b71774c5eaa1059ac1097f8b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/clementang/.gradle/caches/9.0.0/transforms/bc745bd1b71774c5eaa1059ac1097f8b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a0371b5e29a585c02d589bd53a671b78/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a0371b5e29a585c02d589bd53a671b78/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/90603a00842f5978057745267dfa33a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/90603a00842f5978057745267dfa33a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:25:7-33
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:24:7-39
+	android:theme
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:27:7-40
+	android:taskAffinity
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:26:7-32
+activity#com.google.mlkit.genai.demo.EntryChoiceActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:29:5-37:16
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:32:9-45
+	android:exported
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:31:9-32
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:30:9-71
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:33:7-36:23
+action#android.intent.action.MAIN
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:34:9-61
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:34:17-58
+category#android.intent.category.LAUNCHER
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:35:9-69
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:35:19-66
+activity#com.google.mlkit.genai.demo.kotlin.SummarizationActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:39:5-42:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:42:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:41:9-65
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:40:9-80
+activity#com.google.mlkit.genai.demo.java.SummarizationActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:44:5-47:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:47:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:46:9-63
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:45:9-78
+activity#com.google.mlkit.genai.demo.kotlin.RewritingActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:49:5-52:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:52:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:51:9-61
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:50:9-76
+activity#com.google.mlkit.genai.demo.java.RewritingActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:54:5-57:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:57:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:56:9-59
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:55:9-74
+activity#com.google.mlkit.genai.demo.kotlin.ProofreadingActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:59:5-62:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:62:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:61:9-64
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:60:9-79
+activity#com.google.mlkit.genai.demo.java.ProofreadingActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:64:5-67:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:67:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:66:9-62
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:65:9-77
+activity#com.google.mlkit.genai.demo.kotlin.ImageDescriptionActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:69:5-72:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:72:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:71:9-69
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:70:9-83
+activity#com.google.mlkit.genai.demo.java.ImageDescriptionActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:74:5-77:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:77:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:76:9-67
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:75:9-81
+activity#com.google.mlkit.genai.demo.kotlin.OpenPromptActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:79:5-82:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:82:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:81:9-63
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:80:9-77
+activity#com.google.mlkit.genai.demo.java.OpenPromptActivity
+ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:84:5-87:48
+	android:screenOrientation
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:87:9-45
+	android:label
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:86:9-61
+	android:name
+		ADDED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml:85:9-75
+uses-sdk
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+MERGED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/b1b19224a952ac394e6fdb0b83e87f3c/transformed/preference-ktx-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/b1b19224a952ac394e6fdb0b83e87f3c/transformed/preference-ktx-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.material:material:1.12.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c5f8c05fe2d936d627c588af65064965/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c5f8c05fe2d936d627c588af65064965/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.preference:preference:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/2b50fcd1078e7f09d3df90ab63a4d0d9/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/2b50fcd1078e7f09d3df90ab63a4d0d9/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/clementang/.gradle/caches/9.0.0/transforms/144ed7c1a4b92709824a003197160127/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/clementang/.gradle/caches/9.0.0/transforms/144ed7c1a4b92709824a003197160127/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/clementang/.gradle/caches/9.0.0/transforms/ad573086cb95b7aacb628632fb478c0c/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/clementang/.gradle/caches/9.0.0/transforms/ad573086cb95b7aacb628632fb478c0c/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/0aca34c66740dd948057c008ebca083b/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/0aca34c66740dd948057c008ebca083b/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/clementang/.gradle/caches/9.0.0/transforms/bc745bd1b71774c5eaa1059ac1097f8b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/clementang/.gradle/caches/9.0.0/transforms/bc745bd1b71774c5eaa1059ac1097f8b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/2d14571d30c53727e7f13fc607d8e59c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/2d14571d30c53727e7f13fc607d8e59c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/dced3edfac380cc4a7d2dcb37141e2f9/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/dced3edfac380cc4a7d2dcb37141e2f9/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/5da1f933085bdc25620fffc3fb307e2f/transformed/glide-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/5da1f933085bdc25620fffc3fb307e2f/transformed/glide-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a0371b5e29a585c02d589bd53a671b78/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a0371b5e29a585c02d589bd53a671b78/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/1e437e3c8b913a3d0a1dd0da8a4aebe0/transformed/fragment-ktx-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/1e437e3c8b913a3d0a1dd0da8a4aebe0/transformed/fragment-ktx-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/593bd52c245bd2243f0beadc2686f2c9/transformed/fragment-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.1] /Users/clementang/.gradle/caches/9.0.0/transforms/593bd52c245bd2243f0beadc2686f2c9/transformed/fragment-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/clementang/.gradle/caches/9.0.0/transforms/f63cc71a452eeae1b569d95feb4eaac7/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/clementang/.gradle/caches/9.0.0/transforms/f63cc71a452eeae1b569d95feb4eaac7/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2c0e72ce1515a747f382791f90f95a3a/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2c0e72ce1515a747f382791f90f95a3a/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/905e92a541c310c1eefa0bbaccc98c42/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/905e92a541c310c1eefa0bbaccc98c42/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/4681d582b8b76333f73f2eb8aeca50d4/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/4681d582b8b76333f73f2eb8aeca50d4/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a7b3fa6a7a4bd64d25b9d2fd50469d03/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a7b3fa6a7a4bd64d25b9d2fd50469d03/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/3a352b24289bc44d6e6bd7dcf843ab1b/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/3a352b24289bc44d6e6bd7dcf843ab1b/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/5cf1e80858c0029746cc4e50bc2686a1/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/5cf1e80858c0029746cc4e50bc2686a1/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/321c6e2c20bfcc4142b1f83b0f424ea3/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/321c6e2c20bfcc4142b1f83b0f424ea3/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/6b491d2cad846985547fe6d556f165ae/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/6b491d2cad846985547fe6d556f165ae/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/078bc962de02e3bfb404b5d237545027/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/078bc962de02e3bfb404b5d237545027/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c252e10195c01b24cf1b3cdc18523bcd/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c252e10195c01b24cf1b3cdc18523bcd/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/03511eed5e28f9bf663940f519eee160/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/03511eed5e28f9bf663940f519eee160/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/160eb6869f34c9f0771196b3743b1109/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/160eb6869f34c9f0771196b3743b1109/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/70a1c9bb187850b2ac6261aa6ca7ad98/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/70a1c9bb187850b2ac6261aa6ca7ad98/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/e349afa489804296ce10b0915aebe987/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/e349afa489804296ce10b0915aebe987/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/ce0f6642ea2c6f18070a85dcb7aacdc9/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/ce0f6642ea2c6f18070a85dcb7aacdc9/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/785bb1bf9d1e1b84d6de5bedcd7f21a8/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/785bb1bf9d1e1b84d6de5bedcd7f21a8/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/84473f7b787845800cde1c4fb0641b5c/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/84473f7b787845800cde1c4fb0641b5c/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/fd65932b64104d9b733e7614437e2930/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/fd65932b64104d9b733e7614437e2930/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/f7e662a826436df85624e19f957e5374/transformed/lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/f7e662a826436df85624e19f957e5374/transformed/lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/6bafd5e56d13d385a7a1e21f304ac4cd/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/6bafd5e56d13d385a7a1e21f304ac4cd/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/170b62f0b3fc1cc2e77ee433589c450f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/170b62f0b3fc1cc2e77ee433589c450f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/6d892aaf74c59768f612bfdf5c9693b0/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/6d892aaf74c59768f612bfdf5c9693b0/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/45b07b3ecf3e8b669be2fb329e46b887/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/45b07b3ecf3e8b669be2fb329e46b887/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/967fdf964c55c116c181d061ae27c1d2/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/967fdf964c55c116c181d061ae27c1d2/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/de8e106b68e91ceb9488a5e383937730/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/clementang/.gradle/caches/9.0.0/transforms/de8e106b68e91ceb9488a5e383937730/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/86ec1e4e4bcd45f445c20b32814b9b42/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/86ec1e4e4bcd45f445c20b32814b9b42/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/9a52f37af24384b7fcc94e35bbf68300/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/9a52f37af24384b7fcc94e35bbf68300/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/b223bd8948f49825b95c72402ec38ee7/transformed/gifdecoder-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/b223bd8948f49825b95c72402ec38ee7/transformed/gifdecoder-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/clementang/.gradle/caches/9.0.0/transforms/c507e2c3a2eca27c73c0d256a6c7cd29/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/clementang/.gradle/caches/9.0.0/transforms/c507e2c3a2eca27c73c0d256a6c7cd29/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d2c7765e4fc94b3373fb080f8ce29c40/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d2c7765e4fc94b3373fb080f8ce29c40/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/75ebb0d469b18c72f15732b69fb86f52/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /Users/clementang/.gradle/caches/9.0.0/transforms/75ebb0d469b18c72f15732b69fb86f52/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/9163e5ea1f9e7d4e41a04936000042c0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/9163e5ea1f9e7d4e41a04936000042c0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/90603a00842f5978057745267dfa33a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/90603a00842f5978057745267dfa33a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/21edc8e43b049dedca0f79e2903d2636/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/21edc8e43b049dedca0f79e2903d2636/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c2faf35d5b22016d9d179e531bae21e0/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/c2faf35d5b22016d9d179e531bae21e0/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/e24b3692c8a9465a5cb415522ce65646/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/e24b3692c8a9465a5cb415522ce65646/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/10beccad4a346c2f749c3620b0f36d39/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/10beccad4a346c2f749c3620b0f36d39/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a41a0bbf285591592b569233dc4f4e0b/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a41a0bbf285591592b569233dc4f4e0b/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/clementang/.gradle/caches/9.0.0/transforms/ff32739313e76bfededa17f6713f4cad/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/clementang/.gradle/caches/9.0.0/transforms/ff32739313e76bfededa17f6713f4cad/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/6944c48edc85b2145489de9e355b99a7/transformed/disklrucache-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.5] /Users/clementang/.gradle/caches/9.0.0/transforms/6944c48edc85b2145489de9e355b99a7/transformed/disklrucache-5.0.5/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/clementang/AndroidStudioProjects/mlkit-demo/android/genai/app/src/main/AndroidManifest.xml
+uses-permission#com.google.android.apps.aicore.service.BIND_SERVICE
+ADDED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:9:5-91
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:9:5-91
+	android:name
+		ADDED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:9:22-88
+queries
+ADDED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:11:5-13:15
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:9:5-11:15
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:9:5-11:15
+package#com.google.android.aicore
+ADDED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-image-description:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/10eeaa5dbc6c95ddde49aa093ccf9696/transformed/genai-image-description-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-proofreading:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/0931a9437398295e142a9d0ed619f2af/transformed/genai-proofreading-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-rewriting:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/c0b998bfe0be2b5c829331c1b68317f1/transformed/genai-rewriting-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-summarization:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/7b88b59a70ed39e293695e3895c16c45/transformed/genai-summarization-1.0.0-beta1/AndroidManifest.xml:12:9-61
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:10:9-61
+MERGED from [com.google.mlkit:genai-common:1.0.0-beta3] /Users/clementang/.gradle/caches/9.0.0/transforms/44d80006d3223b117b66df68747e9399/transformed/genai-common-1.0.0-beta3/AndroidManifest.xml:10:9-61
+	android:name
+		ADDED from [com.google.mlkit:genai-prompt:1.0.0-beta1] /Users/clementang/.gradle/caches/9.0.0/transforms/e12f6febb7907e4ab242fd965c2230ef/transformed/genai-prompt-1.0.0-beta1/AndroidManifest.xml:12:18-58
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:18:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:16:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/clementang/.gradle/caches/9.0.0/transforms/634f7b5733122c103ce5c67c32c0ac11/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/clementang/.gradle/caches/9.0.0/transforms/85b6b9a2e9ab98f5e716222be8cd5956/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/clementang/.gradle/caches/9.0.0/transforms/a906941cbe2956136eb1872fe43401d7/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/clementang/.gradle/caches/9.0.0/transforms/fb89118cce7447c3df2af243981f2f9f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/clementang/.gradle/caches/9.0.0/transforms/d5e56dd8dd3dfe8f6ac950f73eb46968/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/clementang/.gradle/caches/9.0.0/transforms/2eec7c8825aa2fad653c7191d1c94a20/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/clementang/.gradle/caches/9.0.0/transforms/3943f9c4c2a919a731268ca7db2b7141/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+permission#com.google.mlkit.genai.demo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+uses-permission#com.google.mlkit.genai.demo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/clementang/.gradle/caches/9.0.0/transforms/4bf9dd2ba1d29e3b7c28084c3138beba/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/clementang/.gradle/caches/9.0.0/transforms/998663fd97d55a145130086f40b3b6c9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:22-76
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:22-64
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/clementang/.gradle/caches/9.0.0/transforms/f1dc1e381830bdf74a602a1479e466ec/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/clementang/.gradle/caches/9.0.0/transforms/d515f7a1e148df341ca707aeedcb893f/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132

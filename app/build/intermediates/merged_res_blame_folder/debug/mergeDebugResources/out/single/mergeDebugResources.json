@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_activity_summarization.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/activity_summarization.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_activity_image_description.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/activity_image_description.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/drawable_list_item_background.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/drawable/list_item_background.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/drawable_ic_add_photo.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/drawable/ic_add_photo.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_activity_entry_choice.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/activity_entry_choice.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_row_item_request_text_and_images.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/row_item_request_text_and_images.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_row_item_response.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/row_item_response.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/drawable_ic_send.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/drawable_request_item_background.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/drawable/request_item_background.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_entry_choice_item.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/entry_choice_item.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/drawable_response_item_background.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/drawable/response_item_background.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_activity_rewrite.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/activity_rewrite.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/menu_menu_main.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_row_item_request_text.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/row_item_request_text.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_dialog_generation_config.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/dialog_generation_config.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_row_item_request_image.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/row_item_request_image.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/drawable_edit_text_background_chat.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/drawable/edit_text_background_chat.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_activity_openprompt.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/activity_openprompt.xml"
+    },
+    {
+        "merged": "com.google.mlkit.genai.demo.app-debug-45:/layout_activity_proofreading.xml.flat",
+        "source": "com.google.mlkit.genai.demo.app-main-47:/layout/activity_proofreading.xml"
+    }
+]
